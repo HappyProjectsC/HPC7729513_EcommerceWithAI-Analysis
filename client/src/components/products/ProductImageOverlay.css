@@ -1,0 +1,313 @@
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.95));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 10;
+  animation: fadeIn 0.3s ease-in;
+  /* Accessibility: Ensure focus is visible */
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  backdrop-filter: blur(4px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  border-radius: inherit;
+}
+
+/* Always visible overlay styles - Enhanced visibility */
+.overlay-always-visible {
+  opacity: 1 !important;
+  display: flex !important;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.98)) !important;
+  backdrop-filter: blur(6px);
+}
+
+/* Mode-specific always-visible backgrounds - Higher contrast */
+.overlay-always-visible.product-overlay-exploration {
+  background: linear-gradient(to bottom, rgba(6, 182, 212, 0.95), rgba(34, 211, 238, 0.98)) !important;
+  color: #0f172a;
+}
+
+.overlay-always-visible.product-overlay-price {
+  background: linear-gradient(to bottom, rgba(16, 185, 129, 0.95), rgba(5, 150, 105, 0.98)) !important;
+  color: #ffffff;
+}
+
+/* Position variants */
+.product-overlay-top {
+  align-items: flex-start;
+  padding-top: 1rem;
+}
+
+.product-overlay-bottom {
+  align-items: flex-end;
+  padding-bottom: 1rem;
+}
+
+.product-overlay-center {
+  align-items: center;
+}
+
+.product-overlay:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* Mode-specific styling */
+.product-overlay-brand {
+  background: linear-gradient(to bottom, rgba(99, 102, 241, 0.85), rgba(139, 92, 246, 0.95));
+  border-radius: 16px;
+}
+
+.product-overlay-offer {
+  background: linear-gradient(to bottom, rgba(220, 38, 38, 0.85), rgba(239, 68, 68, 0.95));
+  border-radius: 8px;
+}
+
+.product-overlay-price {
+  background: linear-gradient(to bottom, rgba(16, 185, 129, 0.85), rgba(5, 150, 105, 0.95));
+  border-radius: 4px;
+}
+
+.product-overlay-interaction {
+  background: linear-gradient(to bottom, rgba(139, 92, 246, 0.85), rgba(167, 139, 250, 0.95));
+  border-radius: 12px;
+}
+
+.product-overlay-exploration {
+  background: linear-gradient(to bottom, rgba(6, 182, 212, 0.85), rgba(34, 211, 238, 0.95));
+  border-radius: 12px;
+}
+
+.product-overlay-premium {
+  background: linear-gradient(to bottom, rgba(30, 41, 59, 0.9), rgba(51, 65, 85, 0.95));
+  border-radius: 4px;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+  .product-overlay {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .overlay-description {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  
+  .overlay-marketing-copy {
+    font-size: 1rem;
+  }
+}
+
+/* Touch-friendly on mobile */
+@media (hover: none) and (pointer: coarse) {
+  .product-overlay {
+    /* Ensure overlay is easily dismissible on touch devices */
+    touch-action: manipulation;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.overlay-content {
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+.overlay-marketing-copy {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #fbbf24;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.overlay-always-visible .overlay-marketing-copy {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+}
+
+.overlay-always-visible.product-overlay-exploration .overlay-marketing-copy {
+  color: #0f172a;
+  text-shadow: 0 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+.overlay-always-visible.product-overlay-price .overlay-marketing-copy {
+  color: #fef3c7;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-description {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 400;
+}
+
+/* Enhanced visibility for always-visible overlays */
+.overlay-always-visible .overlay-description {
+  font-size: 1rem;
+  line-height: 1.8;
+  font-weight: 500;
+  color: inherit;
+}
+
+.overlay-always-visible.product-overlay-exploration .overlay-description {
+  color: #0f172a;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+.overlay-always-visible.product-overlay-price .overlay-description {
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.overlay-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.overlay-features li {
+  padding: 0.5rem 0;
+  font-size: 0.875rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.overlay-features li:last-child {
+  border-bottom: none;
+}
+
+.overlay-features li::before {
+  content: '✓ ';
+  color: #10b981;
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.read-more-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  transition: background 0.2s ease;
+}
+
+.read-more-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.read-more-btn:focus {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+/* Brand mode specific styles */
+.overlay-brand-story {
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.brand-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Offer mode specific styles */
+.overlay-savings-highlight {
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.savings-amount {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(220, 38, 38, 0.9);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Price mode specific styles */
+.overlay-price-info {
+  margin-bottom: 0.75rem;
+}
+
+.price-comparison {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.original-price-overlay {
+  font-size: 0.875rem;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.discounted-price-overlay {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #10b981;
+}
+
+.savings-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(16, 185, 129, 0.9);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+/* Responsive adjustments for always-visible overlays */
+@media (max-width: 768px) {
+  .overlay-always-visible {
+    padding: 1rem;
+    font-size: 0.85rem;
+  }
+  
+  .overlay-always-visible .overlay-description {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+  
+  .savings-amount,
+  .discounted-price-overlay {
+    font-size: 0.9rem;
+  }
+}
+

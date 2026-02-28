@@ -1,0 +1,125 @@
+.emi-display {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(37, 99, 235, 0.05));
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.emi-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.emi-icon {
+  font-size: 1.5rem;
+}
+
+.emi-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color, #1f2937);
+  margin: 0;
+}
+
+.emi-calculator {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.emi-tenure-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.emi-tenure-selector label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-color, #6b7280);
+}
+
+.emi-tenure-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.emi-tenure-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  color: var(--text-color, #6b7280);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.emi-tenure-btn:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.emi-tenure-btn.active {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.emi-result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.emi-amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3b82f6;
+  line-height: 1;
+}
+
+.emi-note {
+  font-size: 0.875rem;
+  color: var(--text-color, #6b7280);
+}
+
+.emi-simple {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.emi-amount-simple {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #3b82f6;
+}
+
+.emi-note-simple {
+  font-size: 0.875rem;
+  color: var(--text-color, #6b7280);
+}
+
+@media (max-width: 768px) {
+  .emi-display {
+    padding: 1rem;
+  }
+  
+  .emi-tenure-buttons {
+    flex-direction: column;
+  }
+  
+  .emi-tenure-btn {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,120 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.search-input {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-base);
+  font-weight: 400;
+  transition: all var(--transition-base);
+  background: var(--color-white);
+  color: var(--color-gray-900);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1), var(--shadow-md);
+}
+
+.search-input::placeholder {
+  color: var(--color-gray-400);
+  font-weight: 400;
+}
+
+.search-button {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 48px;
+  box-shadow: var(--shadow-md);
+}
+
+.search-button:hover {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lg);
+}
+
+.search-button:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Brand mode styling */
+.brand-layout .search-bar .search-input {
+  border-color: var(--primary-color, #667eea);
+  font-family: 'Georgia', serif;
+}
+
+.brand-layout .search-bar .search-button {
+  background: var(--primary-color, #667eea);
+}
+
+/* Offer mode styling */
+.offer-layout .search-bar .search-input {
+  border-color: var(--primary-color, #dc2626);
+  font-weight: 600;
+}
+
+.offer-layout .search-bar .search-button {
+  background: var(--primary-color, #dc2626);
+}
+
+.offer-layout .search-bar .search-button:hover {
+  background: var(--secondary-color, #f5576c);
+}
+
+/* Price mode styling */
+.price-layout .search-bar .search-input {
+  border-color: var(--primary-color, #10b981);
+}
+
+.price-layout .search-bar .search-button {
+  background: var(--primary-color, #10b981);
+}
+
+.price-layout .search-bar .search-button:hover {
+  background: var(--secondary-color, #059669);
+}
+
+@media (max-width: 768px) {
+  .search-bar {
+    max-width: 100%;
+  }
+  
+  .search-input {
+    font-size: 0.9rem;
+    padding: 0.625rem 0.875rem;
+  }
+  
+  .search-button {
+    padding: 0.625rem 1rem;
+    font-size: 1.1rem;
+  }
+}
+

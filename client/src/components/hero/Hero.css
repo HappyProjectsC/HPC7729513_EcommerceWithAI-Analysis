@@ -1,0 +1,237 @@
+.hero {
+  width: 100%;
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 3rem 2rem;
+  }
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Brand Hero */
+.brand-hero {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+}
+
+.brand-showcase {
+  margin-top: 2rem;
+}
+
+.brand-showcase h3 {
+  font-size: 1.25rem;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.brand-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.brand-badge {
+  background: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  color: #667eea;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.brand-badge:hover {
+  transform: translateY(-2px);
+}
+
+.badge-count {
+  color: #9ca3af;
+  font-size: 0.9em;
+}
+
+.brand-featured {
+  margin-top: 2rem;
+}
+
+.brand-featured > span {
+  display: block;
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+/* Offer Hero */
+.offer-hero {
+  background: linear-gradient(135deg, #dc2626 0%, #f5576c 100%);
+  color: white;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+}
+
+.offer-hero.aggressive {
+  background: linear-gradient(135deg, #dc2626 0%, #f5576c 50%, #f59e0b 100%);
+}
+
+.offer-countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.countdown-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (min-width: 768px) {
+  .countdown-label {
+    font-size: 1.25rem;
+  }
+}
+
+.countdown-timer {
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  letter-spacing: 4px;
+}
+
+@media (min-width: 768px) {
+  .countdown-timer {
+    font-size: 4rem;
+    padding: 1.5rem 3rem;
+  }
+}
+
+.customer-message {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  opacity: 0.95;
+}
+
+.shop-now-btn {
+  background: white;
+  color: #dc2626;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 1rem;
+}
+
+.shop-now-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Price Hero */
+.price-hero {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+}
+
+.price-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.price-hero .hero-title {
+  color: #10b981;
+}
+
+.price-hero .hero-subtitle {
+  color: #6b7280;
+}
+
+.viewed-info {
+  font-size: 0.95rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.value-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.badge {
+  padding: 0.5rem 1.25rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.badge.best-value {
+  background: #10b981;
+  color: white;
+}
+
+.badge.price-drop {
+  background: #3b82f6;
+  color: white;
+}
+
+.badge.savings {
+  background: #f59e0b;
+  color: white;
+}
+
+.badge.clearance {
+  background: #ef4444;
+  color: white;
+}
+
+
+

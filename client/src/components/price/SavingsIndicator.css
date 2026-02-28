@@ -1,0 +1,54 @@
+.savings-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.05));
+  border: 1px solid var(--primary-color, #10b981);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.savings-icon {
+  font-size: 2rem;
+}
+
+.savings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.savings-label {
+  font-size: 0.875rem;
+  color: var(--text-color, #6b7280);
+  font-weight: 500;
+}
+
+.savings-amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color, #10b981);
+  line-height: 1;
+}
+
+.savings-percent {
+  font-size: 0.875rem;
+  color: var(--primary-color, #10b981);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .savings-indicator {
+    padding: 0.75rem;
+  }
+  
+  .savings-icon {
+    font-size: 1.5rem;
+  }
+  
+  .savings-amount {
+    font-size: 1.25rem;
+  }
+}
+

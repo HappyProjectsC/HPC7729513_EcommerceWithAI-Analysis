@@ -1,0 +1,74 @@
+.price-comparison {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.price-comparison-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color, #1f2937);
+  margin: 0 0 1rem 0;
+}
+
+.price-comparison-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.price-comparison-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.price-comparison-item.our-price {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: var(--primary-color, #10b981);
+}
+
+.price-source {
+  font-size: 0.875rem;
+  color: var(--text-color, #6b7280);
+  font-weight: 500;
+}
+
+.price-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-color, #1f2937);
+}
+
+.price-savings {
+  font-size: 0.875rem;
+  color: var(--primary-color, #10b981);
+  font-weight: 600;
+  background: rgba(16, 185, 129, 0.1);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.price-difference {
+  font-size: 0.875rem;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .price-comparison {
+    padding: 1rem;
+  }
+  
+  .price-comparison-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+

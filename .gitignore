@@ -1,0 +1,10 @@
+README.md
+PERSONALIZATION_DEMO.md
+HPC7729513_Ecommerce_Personalization_v2.0.pptx
+HPC7729513_Ecommerce_Personalization.pptx
+HPC7729513_CodeBase.zip
+DEMO_GUIDE.md
+HPC7729513_CodeBase/
+client/node_modules/
+server/node_modules/
+ml-service/venv

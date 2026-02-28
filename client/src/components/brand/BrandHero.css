@@ -1,0 +1,89 @@
+.brand-hero {
+  background: var(--gradient, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
+  color: white;
+  padding: 4rem 2rem;
+  border-radius: 20px;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+}
+
+.brand-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand-hero-main {
+  text-align: center;
+}
+
+.brand-hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+.brand-hero-brand-name {
+  display: block;
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-top: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.brand-hero-subtitle {
+  font-size: 1.25rem;
+  opacity: 0.95;
+  margin: 0 0 2rem 0;
+  line-height: 1.6;
+}
+
+.brand-hero-other-brands {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.other-brands-label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.other-brand-tag {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.other-brand-tag:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .brand-hero {
+    padding: 3rem 1.5rem;
+  }
+  
+  .brand-hero-title {
+    font-size: 2rem;
+  }
+  
+  .brand-hero-brand-name {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+  
+  .brand-hero-subtitle {
+    font-size: 1rem;
+  }
+}
+

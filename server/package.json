@@ -1,0 +1,44 @@
+{
+  "name": "ecommerce-server",
+  "version": "1.0.0",
+  "description": "E-commerce backend with AI personalization",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:prod": "node src/index.production.js",
+    "dev": "nodemon src/index.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "create-indexes": "node scripts/createIndexes.js",
+    "seed": "node scripts/seedProducts.js",
+    "postinstall": "echo 'Remember to copy .env.example to .env and configure it!'",
+    "validate-env": "node -e \"import('./src/config/env.js').then(m => m.validateEnv())\"",
+    "health-check": "curl http://localhost:5000/health || echo 'Server not running'",
+    "demo:check": "node scripts/checkUserModes.js",
+    "demo:diagnose": "node scripts/diagnoseModes.js",
+    "demo:reset": "node scripts/resetUserBehavior.js",
+    "demo:clear": "node scripts/clearBehavior.js",
+    "demo:users": "node scripts/createDemoUsers.js",
+    "demo:offers": "node scripts/createTestOffers.js",
+    "demo:setup": "node scripts/createTestOffers.js && node scripts/createDemoUsers.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "express-validator": "^7.0.1",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+

@@ -1,0 +1,148 @@
+.offer-manager {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.offer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.offer-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.offers-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.offer-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.offer-card h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+}
+
+.offer-card p {
+  margin: 0.5rem 0;
+  color: #6b7280;
+}
+
+.offer-card button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ui-layout-preview {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 0.5rem;
+}
+
+.preview-modes {
+  margin: 0;
+}
+
+.preview-modes p {
+  margin: 0 0 0.75rem 0;
+  font-weight: 600;
+  color: #374151;
+}
+
+.preview-modes ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.preview-modes li {
+  margin: 0.5rem 0;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.preview-note {
+  margin: 0;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.offer-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.offer-status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.offer-card.offer-active .offer-status-badge {
+  background: #10b981;
+  color: white;
+}
+
+.offer-card.offer-inactive .offer-status-badge {
+  background: #ef4444;
+  color: white;
+}
+
+.offer-card-details {
+  margin-bottom: 1rem;
+}
+
+.offer-card-details p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.offer-card-details strong {
+  color: #374151;
+  font-weight: 600;
+}
+
+.offer-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.offer-card-actions button {
+  flex: 1;
+  margin-top: 0;
+}
+
+.offer-card-actions button:last-child {
+  background: #6b7280;
+}
+
+.offer-card-actions button:last-child:hover {
+  background: #4b5563;
+}
+

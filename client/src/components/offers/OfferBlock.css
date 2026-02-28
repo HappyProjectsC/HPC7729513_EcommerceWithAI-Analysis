@@ -1,0 +1,61 @@
+.offer-block {
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.1), rgba(239, 68, 68, 0.05));
+  border: 2px solid var(--primary-color, #dc2626);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.offer-block-header {
+  margin-bottom: 1.5rem;
+}
+
+.offer-block-title-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.offer-block-title {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--primary-color, #dc2626);
+  margin: 0;
+}
+
+.offer-block-badge {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+}
+
+.offer-block-description {
+  color: var(--text-color, #6b7280);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.offer-block-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .offer-block-products {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .offer-block-products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+

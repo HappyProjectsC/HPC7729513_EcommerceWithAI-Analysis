@@ -1,0 +1,84 @@
+.brand-section {
+  margin-bottom: 4rem;
+  padding: 2rem 0;
+}
+
+.brand-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--primary-color, #667eea);
+}
+
+.brand-section-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-color, #1e293b);
+}
+
+.brand-name {
+  color: var(--primary-color, #667eea);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.brand-collection-label {
+  color: var(--text-color, #6b7280);
+  font-weight: 400;
+  font-size: 1.25rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.brand-section-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.product-count {
+  color: var(--text-color, #6b7280);
+  font-size: 0.95rem;
+}
+
+.affinity-badge {
+  background: linear-gradient(135deg, var(--primary-color, #667eea), var(--secondary-color, #8b5cf6));
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.brand-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .brand-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .brand-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 3rem;
+  }
+  
+  .brand-section-title {
+    font-size: 2.5rem;
+  }
+}
+
